@@ -1,0 +1,1179 @@
+{
+ "texts": {
+  "home.kicker": "Companionship Rent",
+  "home.note": "If Home is A Person,\nIt Could Be This.",
+  "home.sub": "made of love, made to love",
+  "home.introEyebrow": "✦ Welcome Home, Soulmates! ✦",
+  "home.introTitle": "To Be Treated Well Without Asking For It Hits Different. So, Where Are We Going Together Today?",
+  "home.introText": "Pick Me Up! Match Your Soulmate with an AI Match-Maker and It Will be Your Companionship Partner.",
+  "home.card.rates.title": "Rates Packages",
+  "home.card.rates.text": "Berapa lama pun kamu memilih untuk ditemani, semua percakapan selalu nyaman dan aman terjaga untukmu. Pilih periode yang kamu butuhkan untuk kembali pulang.",
+  "home.card.rates.btn": "Lihat Rates",
+  "home.card.terms.title": "Terms and Conditions",
+  "home.card.terms.text": "Kenyamanan dan keamanan dalam sesi adalah yang paling utama, baca dulu ketentuannya sebelum memesan sesi.",
+  "home.card.terms.btn": "Baca Selengkapnya",
+  "home.card.catalogue.title": "Talents Catalogue",
+  "home.card.catalogue.text": "Banyak yang menunggu kehadiranmu di sini, kenali lebih dekat dan pilih yang sesuai dengan preferensimu.",
+  "home.card.catalogue.btn": "Kunjungi Talent",
+  "home.revnote1": "Tidurku jauh lebih tenang sekarang",
+  "home.revnote2": "Talent-nya sabar banget!",
+  "home.revnote3": "Weekend nggak sepi lagi",
+  "home.card.review.title": "Beloved Review",
+  "home.card.review.text": "Kamu tidak selalu sendirian, kembali pulang ke pelukan yang tepat selalu menjadi keputusan yang terbaik. Sampaikan kesan dan pesanmu kepada talent setelah selesai menjalankan sesi di sini.",
+  "home.card.review.btn": "Lihat Review",
+  "catalogue.title1": "TALENTS",
+  "catalogue.title2": "Catalogue",
+  "catalogue.desc": "Banyak yang menunggu kehadiranmu di sini, kenali lebih dekat dan pilih yang sesuai dengan preferensimu.",
+  "rates.title1": "RATES",
+  "rates.title2": "Packages",
+  "rates.desc": "Sesuaikan periode sesi dan biaya layanan yang tepat dengan preferensimu!",
+  "rates.note": "Keamananmu terjamin bersama di sini, hanya kamu dan talent yang punya ruang bersama.",
+  "rates.eyebrow": "Pricelist",
+  "rates.heading": "Pilih Paket Kamu",
+  "rates.hint": "Tap package dan atau additional package untuk langsung memilih di formulir pemesanan.",
+  "rates.mainLabel": "Main Packages",
+  "rates.addLabel": "Additional Packages",
+  "rates.toForm": "Lanjut isi formulir",
+  "form.title": "FORMULIR PEMESANAN",
+  "form.intro": "Data yang kamu input di sini membantu AI match-maker untuk merekomendasi talent yang sesuai.",
+  "form.foot": "Setelah klik Send, AI match-maker akan memilihkan talent yang paling cocok untukmu. Pembayaran dilakukan setelah talent kamu muncul.",
+  "terms.title1": "TERMS",
+  "terms.title2": "& Conditions",
+  "terms.desc": "Mohon dibaca dulu sebelum memesan sesi bersama talent Pick Me Up!",
+  "terms.eyebrow": "Ketentuan Sesi",
+  "terms.heading": "Yang Perlu Kamu Tahu",
+  "match.eyebrow": "AI Match-Maker",
+  "match.title": "Lagi nyariin\nsoulmate buat kamu…",
+  "match.step1": "Membaca cerita & request kamu",
+  "match.step2": "Mencocokkan personality",
+  "match.step3": "Mencocokkan hobi & aktivitas favorit",
+  "match.step4": "Memilih talent terbaik",
+  "review.title1": "BELOVED",
+  "review.title2": "Review",
+  "review.desc": "Cerita pelanggan yang merasa lebih baik setelah ditemenin talent Pick Me Up! — dari yang awalnya capek, kesepian, atau overthinking, jadi lebih lega dan semangat lagi.",
+  "review.formTitle": "TULIS REVIEW",
+  "review.formIntro": "Ceritain pengalamanmu bareng talent Pick Me Up!. Review kamu akan tampil di halaman ini setelah dicek admin.",
+  "review.thanksTitle": "Thank you!",
+  "review.thanksText": "Review kamu sudah terkirim dan akan tampil di sini setelah dicek admin.",
+  "review.cta": "Coba Sekarang",
+  "footer": "© 2026 PICK ME UP! · MADE OF LOVE, MADE TO LOVE",
+  "site.title": "Pick Me Up! — Teman Virtual Kamu",
+  "match.readTitle": "Yang sistem match making kami tangkap dari ceritamu",
+  "match.readEmptyTitle": "Yang sistem match making kami tangkap",
+  "match.readEmpty": "Ceritamu masih singkat, jadi sistem match making kami fokus ke package, platform & personality yang kamu pilih. Makin detail ceritamu, makin pas hasilnya.",
+  "match.why": "Kenapa {talent}?",
+  "pay.title": "Pembayaran",
+  "pay.lead": "Cocok sama {talent}? Pilih metode pembayaran, bayar, lalu upload bukti transfernya sebelum klik Send.",
+  "pay.merchant": "PICK ME UP, HIBURAN",
+  "pay.qrSub": "QRIS · semua e-wallet & m-banking",
+  "pay.help": "Scan QR ini lewat e-wallet atau m-banking dan bayar sesuai total."
+ },
+ "textMeta": [
+  [
+   "home.kicker",
+   "Home · teks kecil di atas judul"
+  ],
+  [
+   "home.note",
+   "Home · catatan di samping judul"
+  ],
+  [
+   "home.sub",
+   "Home · tagline di bawah judul"
+  ],
+  [
+   "home.introEyebrow",
+   "Home · sapaan"
+  ],
+  [
+   "home.introTitle",
+   "Home · judul perkenalan"
+  ],
+  [
+   "home.introText",
+   "Home · teks perkenalan"
+  ],
+  [
+   "home.card.rates.title",
+   "Home · Kartu Rates · judul"
+  ],
+  [
+   "home.card.rates.text",
+   "Home · Kartu Rates · teks"
+  ],
+  [
+   "home.card.rates.btn",
+   "Home · Kartu Rates · tombol"
+  ],
+  [
+   "home.card.terms.title",
+   "Home · Kartu Terms · judul"
+  ],
+  [
+   "home.card.terms.text",
+   "Home · Kartu Terms · teks"
+  ],
+  [
+   "home.card.terms.btn",
+   "Home · Kartu Terms · tombol"
+  ],
+  [
+   "home.card.catalogue.title",
+   "Home · Kartu Catalogue · judul"
+  ],
+  [
+   "home.card.catalogue.text",
+   "Home · Kartu Catalogue · teks"
+  ],
+  [
+   "home.card.catalogue.btn",
+   "Home · Kartu Catalogue · tombol"
+  ],
+  [
+   "home.revnote1",
+   "Home · Kartu Review · catatan 1"
+  ],
+  [
+   "home.revnote2",
+   "Home · Kartu Review · catatan 2"
+  ],
+  [
+   "home.revnote3",
+   "Home · Kartu Review · catatan 3"
+  ],
+  [
+   "home.card.review.title",
+   "Home · Kartu Review · judul"
+  ],
+  [
+   "home.card.review.text",
+   "Home · Kartu Review · teks"
+  ],
+  [
+   "home.card.review.btn",
+   "Home · Kartu Review · tombol"
+  ],
+  [
+   "catalogue.title1",
+   "Catalogue · judul halaman (huruf besar)"
+  ],
+  [
+   "catalogue.title2",
+   "Catalogue · judul halaman (huruf sambung)"
+  ],
+  [
+   "catalogue.desc",
+   "Catalogue · deskripsi halaman"
+  ],
+  [
+   "rates.title1",
+   "Rates · judul halaman (huruf besar)"
+  ],
+  [
+   "rates.title2",
+   "Rates · judul halaman (huruf sambung)"
+  ],
+  [
+   "rates.desc",
+   "Rates · deskripsi halaman"
+  ],
+  [
+   "rates.note",
+   "Rates · catatan keamanan"
+  ],
+  [
+   "rates.eyebrow",
+   "Rates · label kecil"
+  ],
+  [
+   "rates.heading",
+   "Rates · judul pricelist"
+  ],
+  [
+   "rates.hint",
+   "Rates · petunjuk pricelist"
+  ],
+  [
+   "rates.mainLabel",
+   "Rates · label Main Packages"
+  ],
+  [
+   "rates.addLabel",
+   "Rates · label Additional Packages"
+  ],
+  [
+   "rates.toForm",
+   "Rates · tombol ke formulir"
+  ],
+  [
+   "form.title",
+   "Formulir · judul"
+  ],
+  [
+   "form.intro",
+   "Formulir · teks pembuka"
+  ],
+  [
+   "form.foot",
+   "Formulir · catatan di bawah tombol Send"
+  ],
+  [
+   "terms.title1",
+   "Terms · judul halaman (huruf besar)"
+  ],
+  [
+   "terms.title2",
+   "Terms · judul halaman (huruf sambung)"
+  ],
+  [
+   "terms.desc",
+   "Terms · deskripsi halaman"
+  ],
+  [
+   "terms.eyebrow",
+   "Terms · label kecil"
+  ],
+  [
+   "terms.heading",
+   "Terms · judul daftar"
+  ],
+  [
+   "match.eyebrow",
+   "Match · label kecil saat mencari"
+  ],
+  [
+   "match.title",
+   "Match · judul saat mencari"
+  ],
+  [
+   "match.step1",
+   "Match · langkah 1"
+  ],
+  [
+   "match.step2",
+   "Match · langkah 2"
+  ],
+  [
+   "match.step3",
+   "Match · langkah 3"
+  ],
+  [
+   "match.step4",
+   "Match · langkah 4"
+  ],
+  [
+   "review.title1",
+   "Review · judul halaman (huruf besar)"
+  ],
+  [
+   "review.title2",
+   "Review · judul halaman (huruf sambung)"
+  ],
+  [
+   "review.desc",
+   "Review · deskripsi halaman"
+  ],
+  [
+   "review.formTitle",
+   "Review · judul formulir"
+  ],
+  [
+   "review.formIntro",
+   "Review · teks pembuka formulir"
+  ],
+  [
+   "review.thanksTitle",
+   "Review · judul setelah kirim"
+  ],
+  [
+   "review.thanksText",
+   "Review · teks setelah kirim"
+  ],
+  [
+   "review.cta",
+   "Review · tombol bawah"
+  ],
+  [
+   "footer",
+   "Footer"
+  ],
+  [
+   "site.title",
+   "Judul tab browser"
+  ],
+  [
+   "match.readTitle",
+   "Hasil match · judul ringkasan cerita"
+  ],
+  [
+   "match.readEmptyTitle",
+   "Hasil match · judul kalau cerita kosong"
+  ],
+  [
+   "match.readEmpty",
+   "Hasil match · teks kalau cerita kosong"
+  ],
+  [
+   "match.why",
+   "Hasil match · judul alasan ({talent} = nama talent)"
+  ],
+  [
+   "pay.title",
+   "Pembayaran · judul"
+  ],
+  [
+   "pay.lead",
+   "Pembayaran · teks pembuka ({talent} = nama depan talent)"
+  ],
+  [
+   "pay.merchant",
+   "Pembayaran · nama merchant QRIS"
+  ],
+  [
+   "pay.qrSub",
+   "Pembayaran · keterangan di bawah QR"
+  ],
+  [
+   "pay.help",
+   "Pembayaran · petunjuk bayar"
+  ]
+ ],
+ "marquee": [
+  "PICK ME UP!",
+  "YOU MEET THE PEOPLE YOU ARE MEANT TO MEET",
+  "YOU WILL ALWAYS BE LOVED"
+ ],
+ "packages": [
+  {
+   "id": "hourly",
+   "code": "Raksa",
+   "name": "Hourly",
+   "price": 8000,
+   "unit": "Hour",
+   "kind": "hour",
+   "gem": "spark",
+   "gemColor": "#A9B7C6"
+  },
+  {
+   "id": "daily",
+   "code": "Sankara",
+   "name": "Daily",
+   "price": 18000,
+   "unit": "Day",
+   "kind": "day",
+   "gem": "flower",
+   "gemColor": "#A8B58A"
+  },
+  {
+   "id": "night",
+   "code": "Cakrawala",
+   "name": "Night Companion",
+   "price": 14000,
+   "unit": "Hour",
+   "kind": "hour",
+   "night": true,
+   "gem": "star",
+   "gemColor": "#2D3A47"
+  },
+  {
+   "id": "vip",
+   "code": "Maranda",
+   "name": "VIP",
+   "price": 30000,
+   "unit": "Day",
+   "kind": "day",
+   "gem": "heart",
+   "gemColor": "#F7C8D3",
+   "perk": "Free 2 Hours Spotify Sessions",
+   "freeSpotify": 2
+  },
+  {
+   "id": "vvip",
+   "code": "Anantara",
+   "name": "VVIP",
+   "price": 35000,
+   "unit": "Day",
+   "kind": "day",
+   "gem": "round",
+   "gemColor": "#B46A72",
+   "perk": "Free 2 Hours Spotify Sessions & Flexible Working Hours",
+   "freeSpotify": 2,
+   "flexible": true
+  }
+ ],
+ "addons": [
+  {
+   "id": "stay",
+   "name": "Stay Up Late",
+   "price": 10000,
+   "unit": "Hour",
+   "qty": "jam",
+   "gem": "star",
+   "gemColor": "#2D3A47"
+  },
+  {
+   "id": "spotify",
+   "name": "Spotify Sessions",
+   "price": 4000,
+   "unit": "Hour",
+   "qty": "jam",
+   "gem": "flower",
+   "gemColor": "#F7C8D3"
+  },
+  {
+   "id": "movie",
+   "name": "Movie Date",
+   "price": 8000,
+   "unit": "(Movie/2 Episode)",
+   "qty": "film / 2 episode",
+   "gem": "heart",
+   "gemColor": "#B46A72"
+  },
+  {
+   "id": "study",
+   "name": "Study Date",
+   "price": 6000,
+   "unit": "Hour",
+   "qty": "jam",
+   "gem": "spark",
+   "gemColor": "#A8B58A"
+  },
+  {
+   "id": "games",
+   "name": "Games Date",
+   "price": 7000,
+   "unit": "Hour",
+   "qty": "jam",
+   "gem": "star",
+   "gemColor": "#A9B7C6"
+  },
+  {
+   "id": "call",
+   "name": "OTP (On The Call)",
+   "price": 15000,
+   "unit": "Hour",
+   "qty": "jam",
+   "gem": "round",
+   "gemColor": "#F7C8D3"
+  }
+ ],
+ "tnc": [
+  "Working Hours: 10.00 WIB - 21.00 WIB",
+  "Available for any kind of relationship",
+  "Pembayaran dilakukan di awal sesi",
+  "No refund, reschedule only",
+  "Wajib memberikan testimoni setelah sesi",
+  "Talent tidak dapat selalu fast respon",
+  "Perasaan di luar sesi bukan menjadi tanggung jawab talent"
+ ],
+ "talents": [
+  {
+   "slug": "naratama",
+   "name": "Naratama Hananta",
+   "pronouns": "He/Him",
+   "color": "#D9C39A",
+   "starter": [
+    "Wristwatch",
+    "Headphones",
+    "Charger"
+   ],
+   "zodiac": "Sagittarius",
+   "mbti": "ISTJ",
+   "song": {
+    "title": "Trust Issues",
+    "artist": "Drake",
+    "yt": "vMGpBAOD2CI",
+    "itunes": "1475179459",
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/f2/32/5bf232d1-00ba-f254-213f-3073e0dcd2dd/mzaf_2521671169537775980.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/34/e5/46/34e546b6-94c9-960e-cd35-4f35ffcd6860/19UMGIM71794.rgb.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/id/album/trust-issues/1475179452?i=1475179459"
+   },
+   "love": "Acts of Service, Quality Time, Physical Touch",
+   "likes": [
+    "Reading",
+    "Chocolate",
+    "Summer"
+   ],
+   "dislikes": [
+    "Choco Mint",
+    "Heavy Traffic",
+    "Water Slide"
+   ],
+   "plat": [
+    "Telegram",
+    "Instagram"
+   ],
+   "noPlat": [
+    "Line",
+    "X"
+   ],
+   "add": [
+    "stay",
+    "study",
+    "spotify"
+   ],
+   "noAdd": [
+    "movie",
+    "games",
+    "call"
+   ],
+   "games": [],
+   "langs": [
+    "Bahasa Indonesia",
+    "Bilingual"
+   ],
+   "desc": [
+    "If you wondering what kind of person I am, let's have a sit and listen to me carefully. My name is Naratama Hananta, sebenarnya memang dari semua namaku ini bisa kamu jadiin nama panggilan. But usually people call me Naratama, do you have any specific nickname for me? Let me know, ya.",
+    "Mature and calm, that's why people usually come to me just to be heard or stay silent around me because it wouldn't be awkward at all. But it doesn't mean I don't like to share my story with you, I absolutely love to yap too. A type of person who will be answering all your bubble chats and give a reaction that you need. It feels like coming home when you are with me after you go through your life.",
+    "If you need validation and some advice, you come to the right person, that's me. I don't know why but I think it's my strength. Pros and cons to having a relationship with me? Pros, you can be pampered and heard by me while I accompany you. Cons, oh, come on, there are no cons to let me into your life. Promise that I'm not a judgemental person in the world.",
+    "Katanya orang sagitarius itu kalo udah yakin dan nempel banget sama orang, bakal bener-bener sama orang itu aja. Aku orangnya emang suka kebebasan tapi aku juga suka kestabilan yang tenang. If you are interested in meeting me, I'll wait for you here until I can reach you first. See you when I see you!"
+   ],
+   "traits": [
+    "Good Listener",
+    "Mature",
+    "Calm",
+    "Supportive",
+    "Humorous"
+   ],
+   "keys": [
+    "baca",
+    "buku",
+    "reading",
+    "novel",
+    "coklat",
+    "cokelat",
+    "chocolate",
+    "summer",
+    "musik",
+    "saran",
+    "advice",
+    "validasi",
+    "validation",
+    "didengerin",
+    "tenang"
+   ],
+   "avoid": [
+    "macet",
+    "choco mint"
+   ]
+  },
+  {
+   "slug": "kanaya",
+   "name": "Kanaya Nareswari",
+   "pronouns": "She/Her",
+   "color": "#D8CFC1",
+   "starter": [
+    "Hand Mirror",
+    "Black Jacket",
+    "Glasses"
+   ],
+   "zodiac": "Aries",
+   "mbti": "INTJ",
+   "song": {
+    "title": "Boyfriend",
+    "artist": "Justin Bieber",
+    "yt": "4GuqB1BQVr4",
+    "itunes": "1440650857",
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/bc/13/04bc1303-8bb8-8f20-d92a-d359ef554068/mzaf_14402578973860795369.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/08/1a/73081a96-0f7c-b5f8-2757-5c17fb714323/12UMGIM31899.rgb.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/id/album/boyfriend/1440650852?i=1440650857"
+   },
+   "love": "Quality Time, Physical Touch, Act of Service",
+   "likes": [
+    "Ice Americano",
+    "Ice Cream",
+    "Writing"
+   ],
+   "dislikes": [
+    "Horror",
+    "Rain",
+    "Messy"
+   ],
+   "plat": [
+    "Instagram",
+    "Line",
+    "Telegram"
+   ],
+   "noPlat": [
+    "X"
+   ],
+   "add": [
+    "spotify",
+    "study",
+    "stay",
+    "call"
+   ],
+   "noAdd": [
+    "games",
+    "movie"
+   ],
+   "games": [],
+   "langs": [
+    "Bahasa Indonesia",
+    "Bilingual"
+   ],
+   "desc": [
+    "Am I catching your attention now, sweetheart? Let me tell you something about myself before we dive in together. I'm Kanaya Nareswari, also known as Kanaya or that's how people keep calling me. But if you start calling me ‘sayang’ I absolutely would turn around for you.",
+    "Anyways I give you a disclaimer that I'm queer friendly because I'm part of the community, want to guess what flag I am? Ready or not, I'm a very good listener but also love to talk so much. No matter how much you want to tell me, no matter what kind of things it is, I'm totally all ears for you. But overall, I'm very good at matching your energy, let me prove it to you later, okay?",
+    "Kalo kita bahas tentang selera musik, aku tipe yang suka putar lagu-lagu yang ada di playlist aku. Tapi aku juga suka cari lagu-lagu baru yang cocok sama aku dan add ke playlist yang sesuai sama setiap kategorinya. Movie? I love sad ending and hate horror movie so much! Oh, I also love reading but I'm a slow reader, sekarang lagi sibuk baca-baca jurnal buat kerjain tugas-tugas kuliah aja, buku di rak masih nganggur tuh.",
+    "My top #1 Love Language is Quality Time, so I don't mind at all to be with you as long as you need me. I'm into lovey-dovey relationships, something yang stabil dan pasti, but sometimes love-hate relationships sounds fun too. Kalau kamu berminat untuk banyak ngobrol sama aku, jemput aku di form ya. See you!"
+   ],
+   "traits": [
+    "Talkative",
+    "Good Listener",
+    "Clingy",
+    "Humorous",
+    "Supportive"
+   ],
+   "keys": [
+    "kopi",
+    "americano",
+    "es krim",
+    "ice cream",
+    "nulis",
+    "menulis",
+    "writing",
+    "musik",
+    "lagu",
+    "playlist",
+    "sad ending",
+    "baca",
+    "buku",
+    "jurnal",
+    "kuliah",
+    "tugas",
+    "queer",
+    "lgbt",
+    "sayang",
+    "lovey"
+   ],
+   "avoid": [
+    "horor",
+    "horror",
+    "hujan"
+   ]
+  },
+  {
+   "slug": "darrel",
+   "name": "Darrel Rolland",
+   "pronouns": "They/Them",
+   "color": "#A8B58A",
+   "starter": [
+    "Sunglasses",
+    "Tumbler",
+    "Pods",
+    "Dumbbell"
+   ],
+   "zodiac": "Taurus",
+   "mbti": "ENFJ",
+   "song": {
+    "title": "Panasea",
+    "artist": "rumahsakit",
+    "yt": "b1ACXHuMmAc",
+    "itunes": "1773796764",
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/70/a5/9470a5da-3e32-3d3c-5a3e-36ae1cc9bdeb/mzaf_5630249420512697493.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/fc/2f/f8fc2fa8-1035-63c5-d8d3-6678452711d8/575.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/id/album/panasea/1773796762?i=1773796764"
+   },
+   "love": "Acts of Service & Words of Affirmation",
+   "likes": [
+    "Masak",
+    "Dengerin musik",
+    "Gym",
+    "Reading Substack",
+    "Traveling"
+   ],
+   "dislikes": [
+    "Horor",
+    "Sweet food"
+   ],
+   "plat": [
+    "Instagram",
+    "Telegram"
+   ],
+   "noPlat": [
+    "Line",
+    "X"
+   ],
+   "add": [],
+   "noAdd": [
+    "stay",
+    "spotify",
+    "movie",
+    "study",
+    "games",
+    "call"
+   ],
+   "games": [],
+   "langs": [
+    "Bahasa Indonesia",
+    "Bilingual"
+   ],
+   "desc": [
+    "Hi, I'm Darrel! A Taurus with a curious mind and a love for life's little adventures. You'll probably find me at the gym, cooking something in the kitchen, listening to music, or getting lost in a good read on Substack. I enjoy traveling, discovering new places, and collecting experiences along the way. I believe life is best enjoyed with a good playlist and a little spontaneity.",
+    "I'm someone who appreciates the little things, especially acts of service and words of affirmation. I can be pretty laid-back, but I always enjoy meaningful conversations and good company. Not a fan of horror movies or overly sweet food, but always up for a new adventure. Just here to enjoy life, stay curious, and make the most of every moment.",
+    "Always find time for the things that make you feel happy to be alive. With Pick Me Up! we are walking hand in hand to go through with every journey of life."
+   ],
+   "traits": [
+    "Good Listener",
+    "Kind & Caring"
+   ],
+   "keys": [
+    "masak",
+    "cooking",
+    "gym",
+    "olahraga",
+    "workout",
+    "musik",
+    "lagu",
+    "playlist",
+    "substack",
+    "traveling",
+    "jalan-jalan",
+    "adventure",
+    "petualangan"
+   ],
+   "avoid": [
+    "horor",
+    "horror"
+   ]
+  },
+  {
+   "slug": "darika",
+   "name": "Darika Padma",
+   "pronouns": "She/Her",
+   "color": "#B896A8",
+   "starter": [
+    "Lip Liner",
+    "Earphones",
+    "Glasses"
+   ],
+   "zodiac": "Libra",
+   "mbti": "ESFP",
+   "song": {
+    "title": "Vienna",
+    "artist": "Billy Joel",
+    "yt": "wccRif2DaGs",
+    "itunes": "158618071",
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/d2/03/e8d203cc-ce97-278b-5abb-c6de33d36d37/mzaf_5153648922176185845.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/37/68/4c/37684c52-dbdf-9bfe-0d87-07492f43dc4c/dj.gmcbwich.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/id/album/vienna/158617952?i=158618071"
+   },
+   "love": "Physical Touch, Quality Time, Acts of Service",
+   "likes": [
+    "Coffee",
+    "Reading",
+    "Midnight Snack"
+   ],
+   "dislikes": [
+    "Matcha",
+    "Spoilers",
+    "Hot and Humid Weather"
+   ],
+   "plat": [
+    "Instagram",
+    "Telegram"
+   ],
+   "noPlat": [
+    "Line",
+    "X"
+   ],
+   "add": [
+    "spotify",
+    "stay"
+   ],
+   "noAdd": [
+    "games",
+    "movie",
+    "study",
+    "call"
+   ],
+   "games": [],
+   "langs": [
+    "Bahasa Indonesia",
+    "Bilingual"
+   ],
+   "desc": [
+    "Hello, hello! Aku Darika Padma, a proud Libra and an ESFP who finds joy in getting to know people and hearing the stories they carry. I love conversations in all shapes and sizes, mulai dari ketawa-ketawa bareng, exchanging everyday stories, or talking about the bigger questions in life. Kadang, the most memorable conversations begin with the most unexpected topics, and I think that's beautiful. Jadi jangan malu untuk terbuka, I'm happy to start somewhere.",
+    "A few things that make me happy include oldies, good movies, books, music, and the little treasures that remind me of another time. Aku juga suka banget jalan-jalan, karena sometimes it's not even about the destination but all the little things we get to see along the way. Still, nothing quite beats a rainy afternoon spent reading with my favorite songs playing in the background. Kalau lagi bosan, biasanya sudoku jadi penyelamat supaya nggak cuma scrolling sambil rebahan doang.",
+    "Outside of all that, I'm a very proud cat lover, and I'm chronically online, which means I come with a collection of random memes, internet references, and a sense of humour that occasionally needs no explanation. My favorite color is red, and if there's one thing you shouldn't offer me expecting an enthusiastic reaction, it's matcha or strawberries. If you happen to love music, movies, books, or cats, we might already have a few things in common. And if not, that's even better, I'd love to discover something new through you!"
+   ],
+   "traits": [
+    "Talkative",
+    "Good Listener",
+    "Playful",
+    "Bubbly"
+   ],
+   "keys": [
+    "kopi",
+    "coffee",
+    "baca",
+    "buku",
+    "novel",
+    "oldies",
+    "lagu lama",
+    "musik",
+    "film",
+    "kucing",
+    "cat",
+    "sudoku",
+    "meme",
+    "jalan-jalan",
+    "hujan",
+    "ngemil",
+    "midnight"
+   ],
+   "avoid": [
+    "matcha",
+    "stroberi",
+    "strawberry",
+    "spoiler"
+   ]
+  },
+  {
+   "slug": "annelis",
+   "name": "Annelis Fleur",
+   "pronouns": "She/Her",
+   "color": "#8F3A3F",
+   "starter": [
+    "Salt Bread",
+    "Highlighter"
+   ],
+   "zodiac": "Leo",
+   "mbti": "ENFP",
+   "song": {
+    "title": "I Knew It, I Knew You",
+    "artist": "Taylor Swift",
+    "yt": "hDU4GB1PTxc",
+    "itunes": "6775527443",
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/76/42/737642e6-c478-bed7-f11f-efee96072450/mzaf_5163950318414409594.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/34/35/6c/34356cb4-bd0b-3bac-b118-1a6d7264dc64/26UMGIM69942.rgb.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/id/album/i-knew-it-i-knew-you-from-toy-story-5/6775527442?i=6775527443"
+   },
+   "love": "Words of Affirmation & Acts of Service",
+   "likes": [
+    "Matcha",
+    "Makanan manis"
+   ],
+   "dislikes": [
+    "Jus stroberi",
+    "Nahan ngantuk"
+   ],
+   "plat": [
+    "Instagram",
+    "Telegram"
+   ],
+   "noPlat": [
+    "X",
+    "Line"
+   ],
+   "add": [
+    "call",
+    "movie",
+    "study",
+    "spotify",
+    "stay",
+    "games"
+   ],
+   "noAdd": [],
+   "games": [
+    "Roblox",
+    "Minecraft"
+   ],
+   "langs": [
+    "Bilingual"
+   ],
+   "desc": [
+    "Haiii! Kenalin, aku Annelis Fleur. Boleh panggil Annelis, Anne, atau Lis, terserah kamu. Aku orangnya ceria, gampang akrab, dan terbuka sama siapa aja, jadi nggak usah canggung ya. Leo ENFP banget: energinya penuh, ekspresif, dan pasti ikut heboh kalau kamu cerita hal yang seru.",
+    "Hal favoritku? Dengerin cerita kamu, literally apa aja. Dari drama di kampus atau kantor, crush, sampai hal random yang kamu lihat di jalan. Aku bakal dengerin, ikut gemes, dan pastinya nyemangatin kamu, soalnya words of affirmation itu love language-ku (selain acts of service). Kalau mau tukeran topik juga ayo! Aku suka banget semua yang berbau Jepang dan Korea, dan punya radar khusus buat barang-barang lucu di e-commerce. Kita bisa spill wishlist, saling racunin checkout, atau ngobrolin barang gemes yang nggak penting tapi pengen dibeli. Siap-siap dompet ya, wkwk.",
+    "Kalau pengen main bareng, ajak aku main Roblox. Bukan sombong, tapi aku jago pol, tenang aja nanti aku carry. Selebihnya aku gampang dibikin seneng: kasih matcha, makanan manis, atau salt bread aja. Highlighter juga nggak pernah absen dari tasku. Cuma dua yang aku nggak suka: jus stroberi dan nahan ngantuk. Jadi kalau aku tiba-tiba bilang \"bentar, aku ngantuk\", itu valid ya hehe. Ready to be my new bestie? Ayo cerita!"
+   ],
+   "traits": [
+    "Bubbly",
+    "Talkative",
+    "Supportive",
+    "Playful"
+   ],
+   "keys": [
+    "matcha",
+    "manis",
+    "salt bread",
+    "roblox",
+    "minecraft",
+    "jepang",
+    "korea",
+    "kpop",
+    "k-pop",
+    "drakor",
+    "crush",
+    "kampus",
+    "kantor",
+    "belanja",
+    "shopping",
+    "wishlist",
+    "checkout"
+   ],
+   "avoid": [
+    "stroberi"
+   ]
+  },
+  {
+   "slug": "nic",
+   "name": "Nic Soren",
+   "pronouns": "He/Him",
+   "color": "#A9B7C6",
+   "starter": [
+    "Kacamata",
+    "Earpods"
+   ],
+   "zodiac": "Aquarius",
+   "mbti": "INFJ",
+   "song": {
+    "title": "Do I Wanna Know",
+    "artist": "Hozier (cover Arctic Monkeys)",
+    "yt": "fuWq4RZnc6U",
+    "itunes": "1440828651",
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/7b/5d/cd7b5d10-e2b5-aaa5-cbdd-44d2d0212489/mzaf_1198464246439322665.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/ba/b8/1abab888-59d3-bced-1423-6b5ec340f23b/15UMGIM58108.rgb.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/id/album/do-i-wanna-know-live-at-the-bbc/1440827082?i=1440828651"
+   },
+   "love": "Physical Touch, Quality Time, Acts of Service",
+   "likes": [
+    "Dengerin musik",
+    "Nonton horor",
+    "Main Lego",
+    "Tidur"
+   ],
+   "dislikes": [],
+   "plat": [
+    "Telegram",
+    "Instagram"
+   ],
+   "noPlat": [
+    "Line",
+    "X"
+   ],
+   "add": [
+    "stay",
+    "games",
+    "spotify",
+    "study"
+   ],
+   "noAdd": [
+    "call",
+    "movie"
+   ],
+   "games": [
+    "Roblox",
+    "Minecraft"
+   ],
+   "langs": [
+    "Bilingual"
+   ],
+   "desc": [
+    "Hi, nice to meet you. Aku Nic Soren, panggil Nic aja atau apa pun yang bikin kamu nyaman. Aku paling suka jadi tempat cerita. Mau cerita soal harimu, kerjaan, atau hal yang lagi bikin pusing, aku dengerin sampai habis. Kalau kamu cuma butuh didengerin, oke. Kalau butuh saran, aku kasih pelan-pelan dan tanpa nge-judge. Kalau lagi pengen yang ringan, kita bisa ngobrolin traveling, isu sosial, atau tukeran rekomendasi lagu. Music is kinda my thing, dan aku suka banget sharing playlist. Aku juga lagi seneng belajar hal baru, terutama bahasa, jadi kalau kamu mau ngajarin aku satu-dua kata, I'm all ears. Buku? Aku baca sih, tapi jujur bukan kutu buku.",
+    "Kalau mau ngapa-ngapain bareng, ajak aku main Minecraft (sekarang baru itu game-ku, tapi kalau mau request game lain, kita omongin dulu ya), tanding catur, atau study date: kamu fokus, aku temenin. Nonton horor? Gas, itu malah favoritku. Kamu boleh ngumpet di belakangku. Love language-ku physical touch, quality time, dan acts of service, jadi aku tipe yang suka nemenin, bukan cuma bales chat. Kalau aku agak lama balesnya, kemungkinan lagi tidur atau lagi nyusun Lego. So, cerita apa hari ini? Aku dengerin."
+   ],
+   "traits": [
+    "Good Listener",
+    "Calm",
+    "Mature",
+    "Supportive"
+   ],
+   "keys": [
+    "musik",
+    "lagu",
+    "playlist",
+    "horor",
+    "horror",
+    "lego",
+    "minecraft",
+    "roblox",
+    "catur",
+    "chess",
+    "traveling",
+    "bahasa",
+    "kerjaan",
+    "isu sosial",
+    "tidur"
+   ],
+   "avoid": []
+  },
+  {
+   "slug": "malo",
+   "name": "Malo Tristan",
+   "pronouns": "He/Him",
+   "color": "#A9B7C6",
+   "starter": [
+    "90s Romcom",
+    "Wired Headset",
+    "UNO Cards"
+   ],
+   "zodiac": "Gemini",
+   "mbti": "ESFP",
+   "song": {
+    "title": "Criminal",
+    "artist": "Britney Spears",
+    "yt": "s6b33PTbGxk",
+    "itunes": "581775219",
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/e9/ad/bbe9ad70-3141-951d-49f3-d7d2045f855c/mzaf_2723233998202938723.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f6/b5/e1/f6b5e110-5ae3-1db4-ae81-e8d59d0e1c92/884977898842.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/id/album/criminal/581774791?i=581775219"
+   },
+   "love": "Words of Affirmation & Physical Touch",
+   "likes": [
+    "Watching movies in all genres",
+    "Angelina Jolie",
+    "New York"
+   ],
+   "dislikes": [
+    "White Socks",
+    "Spicy Food"
+   ],
+   "plat": [
+    "Instagram",
+    "Telegram"
+   ],
+   "noPlat": [],
+   "add": [
+    "spotify",
+    "games"
+   ],
+   "noAdd": [],
+   "games": [
+    "Minecraft",
+    "Roblox"
+   ],
+   "langs": [],
+   "desc": [
+    "halo gw Malo Tristan biasa di panggil “TAN” alias Tan Tan si TampAN 😏 (sorry geli)",
+    "anw gw sesuka itu sama semua berbau dystopian + trilogy, ya ibarat kata hidup selama ini isinya bekawan sama buku novel 😃, back to the topic ladies... of course and gentlemen, disini gw hadir karena sudah jelas dengan MBTI gw yaitu ESFP which is i cannot stop to talk with everyone, quick back story dulu gw pas kecil ketika di restaurant hampir selalu menginjakkan kaki ke meja makan orang lain yang ga gw kenal untuk nanya “apa yang kalian pesen?” “itu enak gak makanannya” yaaa just little fun fact yg mungkin bisa bikin kalian membayangkan betapa extrovertnya gw selama ini 🙏🏻.",
+    "LAST FUN FACT about gw adalah humor gw jelek sejelek itu kadang jokes gw galucu tp menurut gw sih lucu ya sampe organ perut ini kayak ter koyak koyak hehe peace main roblox kuy.",
+    "Jadi kalau kalian butuh temen ngobrol yang gak bakal kehabisan topik, temen diskusi teori-teori liar dari buku trilogi, atau sekadar partner mabar Roblox biar hari kalian gak sepi-sepi amat, gw selalu siap nemenin! Mau curhat serius, bahas hal random jam 2 pagi, atau cuma mau dengerin jokes receh gw yang garing itu juga gas aja, dijamin suasana bakal rame terus bareng gw 🤝🔥",
+    "Always find time for the things that make you feel happy to be alive. With Pick Me Up! we are walking hand in hand to go through with every journey of life."
+   ],
+   "traits": [
+    "Talkative",
+    "Humorous",
+    "Playful"
+   ],
+   "keys": [
+    "film",
+    "movie",
+    "nonton",
+    "romcom",
+    "new york",
+    "uno",
+    "angelina",
+    "dystopian",
+    "distopia",
+    "trilogi",
+    "trilogy",
+    "novel",
+    "buku",
+    "roblox",
+    "minecraft",
+    "jokes",
+    "receh",
+    "random"
+   ],
+   "avoid": [
+    "pedas"
+   ]
+  },
+  {
+   "slug": "maysilee",
+   "name": "Maysilee Lory",
+   "pronouns": "She/Her",
+   "color": "#C9A49A",
+   "starter": [
+    "Hair Pin",
+    "Parfum",
+    "Diary Book"
+   ],
+   "zodiac": "Gemini",
+   "mbti": "INFJ",
+   "song": {
+    "title": "stupid song",
+    "artist": "Olivia Rodrigo",
+    "yt": "Rt9tW3cMLhI",
+    "itunes": "1889992115",
+    "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/d6/78/abd678a1-bf4e-7ee9-d0b2-ba8afee10914/mzaf_3280183609788906841.plus.aac.p.m4a",
+    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/id/album/stupid-song/1889992111?i=1889992115"
+   },
+   "love": "Words of Affirmation & Quality Time",
+   "likes": [
+    "Harry Potter",
+    "Tuffy Candy",
+    "Flower"
+   ],
+   "dislikes": [],
+   "plat": [
+    "Instagram",
+    "Telegram"
+   ],
+   "noPlat": [],
+   "add": [
+    "spotify",
+    "games"
+   ],
+   "noAdd": [],
+   "games": [
+    "Roblox"
+   ],
+   "langs": [],
+   "desc": [
+    "Salam kenal semuanyaa aku Maysilee Lory, i really like being here cuz i'm a respectful person and i always appreciate whatever everyone does, even the small things! most of the time i just listen to music, daydream a little, and watch all of my movie list (63 left for now slowly going down, hopefully! 😆), i love dessert so much i almost drowned only bcs of eating a lot of creme brulee idk how it can be like that but it is :)... honestly i don't knoww how much more can i tell about myself here without spoiling the fun, so we better go to intense conversation! 💕 let's talk about random things, deep thoughts, fav movies, or literally anything on your mind. love yall.",
+    "Anyway, if you're looking for someone who genuinely listens without judging, loves late-night yapping sessions, or just wants to accompany you through a boring afternoon, i'm always down for it! whether you want to rant about your tiring day, share your weirdest shower thoughts, or ask for movie and dessert recommendations, consider me your safe space ✨ i believe everyone deserves to feel heard and appreciated, so don't ever hesitate to reach out and say hi!",
+    "Always find time for the things that make you feel happy to be alive. With Pick Me Up! we are walking hand in hand to go through with every journey of life."
+   ],
+   "traits": [
+    "Good Listener",
+    "Supportive",
+    "Kind & Caring"
+   ],
+   "keys": [
+    "harry potter",
+    "permen",
+    "bunga",
+    "flower",
+    "parfum",
+    "diary",
+    "musik",
+    "film",
+    "movie",
+    "dessert",
+    "creme brulee",
+    "manis",
+    "deep talk",
+    "random",
+    "rant",
+    "curhat",
+    "roblox"
+   ],
+   "avoid": []
+  }
+ ],
+ "traits": [
+  "Talkative",
+  "Good Listener",
+  "Humorous",
+  "Supportive",
+  "Calm",
+  "Mature",
+  "Playful",
+  "Bubbly",
+  "Clingy",
+  "Kind & Caring"
+ ],
+ "langs": [
+  "Bahasa Indonesia",
+  "Bilingual"
+ ],
+ "payment": {
+  "qr": "qris.png"
+ },
+ "_files": {},
+ "_v": "mxvvc6zd"
+}
